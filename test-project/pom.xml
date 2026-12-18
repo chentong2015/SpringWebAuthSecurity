@@ -9,7 +9,7 @@
         <version>1.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>spring-web-security-role</artifactId>
+    <artifactId>test-project</artifactId>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
@@ -18,26 +18,24 @@
     </properties>
 
     <dependencies>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
-            <version>3.2.5</version>
-        </dependency>
-
-        <!-- 添加web-security依赖为Web API添加安全权限配置 -->
+        <!-- TODO. 以下依赖不会引入Servlet和Tomcat, 无法直接启动web应用 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-security</artifactId>
-            <version>3.2.5</version>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.security</groupId>
-            <artifactId>spring-security-core</artifactId>
-            <version>6.4.1</version>
-            <scope>compile</scope>
+            <version>3.3.5</version>
         </dependency>
 
-        <!-- 关于Spring测试和Web Security测试 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <version>3.3.5</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-actuator-autoconfigure</artifactId>
+            <version>3.3.5</version>
+        </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
@@ -50,5 +48,6 @@
             <version>6.4.1</version>
             <scope>test</scope>
         </dependency>
+
     </dependencies>
 </project>

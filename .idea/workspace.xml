@@ -1,9 +1,255 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6ae0156d-55dc-44e1-99b4-7d28556d1acb" name="Changes" comment="refresh project">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/form-input/Default User.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/form-input/Default User.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/form-input/Form Login.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/form-input/Form Login.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/HttpFormLoginApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/HttpFormLoginApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/config/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/config/AuthSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/config/AuthSecurityHandlerConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/config/AuthSecurityHandlerConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/config/AuthUserConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/config/AuthUserConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/controller/HomeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/controller/HomeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/controller/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/controller/PublicController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/controller/PublicController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/handler/CustomAuthFailureHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/handler/CustomAuthFailureHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/java/org/example/handler/CustomLogoutSuccessHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/java/org/example/handler/CustomLogoutSuccessHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/resources/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/resources/templates/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/resources/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/resources/templates/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/src/main/resources/templates/template.html" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-form/src/main/resources/templates/template.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/HttpFormLoginApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/config/AuthSecurityConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/config/AuthSecurityHandlerConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/config/AuthUserConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/controller/HomeController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/controller/LoginController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/controller/PublicController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/handler/CustomAuthFailureHandler.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/handler/CustomAuthSuccessHandler.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/org/example/handler/CustomLogoutSuccessHandler.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/templates/home.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/templates/login.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/classes/templates/template.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/login-form-1.0-SNAPSHOT.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/maven-archiver/pom.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-form/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/httpbasic/Httpbasic Login.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/httpbasic/Httpbasic Login.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/httpbasic/Httpbasic Postman.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/httpbasic/Httpbasic Postman.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/TestHttpBasicApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/TestHttpBasicApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/config/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/config/AuthSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/config/UserDetailsConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/config/UserDetailsConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/controller/PublicController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/controller/PublicController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/controller/SecureController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/controller/SecureController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/java/org/example/handler/CustomHttpBasicAuthEntryPoint.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/java/org/example/handler/CustomHttpBasicAuthEntryPoint.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-httpbasic/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-httpbasic/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-oauth2/第三方登录.PNG" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-oauth2/第三方登录.PNG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/login-oauth2/第三方登录.txt" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/login-oauth2/第三方登录.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-login/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/security-login/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/SpringWebSecurityApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/SpringWebSecurityApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/config/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/config/AuthUserConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthUserConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/config/AuthUserPropertiesConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthUserPropertiesConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/HomeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/HomeController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/FilterObject.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/FilterObject.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/FilterObjectPermissionEvaluator.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/FilterObjectPermissionEvaluator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/HasPermissionConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/HasPermissionConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/HasPermissionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/HasPermissionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/HasPermissionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/HasPermissionService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/参数名称异常.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/参数名称异常.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/filter_object/注解失效异常.png" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/filter_object/注解失效异常.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/role_permission/MethodPermissionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/role_permission/MethodPermissionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/role_permission/MethodPermissionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/role_permission/MethodPermissionService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/controller/role_permission/Role Authority.txt" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/role_permission/Role Authority.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/handler/AuthEntryPointHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/handler/AuthEntryPointHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/handler/JwtAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/handler/JwtAuthenticationFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/model/AuthUserProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/model/AuthUserProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/model/UserRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/model/UserRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/service/DBUserDetailsPasswordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/service/DBUserDetailsPasswordService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/java/org/example/service/UserDetails Services.txt" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/service/UserDetails Services.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/java/WithMockUser.txt" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/java/WithMockUser.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/java/org/example/controller/common/CommonControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/java/org/example/controller/common/CommonControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/java/org/example/controller/user/AdminUserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/java/org/example/controller/user/AdminUserControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/java/org/example/controller/user/MockUserControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/java/org/example/controller/user/MockUserControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/java/org/example/controller/user/UserDetailsControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/java/org/example/controller/user/UserDetailsControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-role/src/test/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/test/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/AuthSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/WebSecurityApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/WebSecurityApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/controller/IndexController.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/controller/IndexController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/controller/SecurityController.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/controller/SecurityController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/filter/CustomHeaderValidatorFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/filter/CustomHeaderValidatorFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/handler/CustomAccessDeniedHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAccessDeniedHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/handler/CustomAuthFailureHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAuthFailureHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/handler/UserAuthenticationErrorHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/UserAuthenticationErrorHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/java/org/example/method/MethodAuthorizeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/java/org/example/method/MethodAuthorizeService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/test/java/controller/SecurityControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/test/java/controller/SecurityControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/spring-web-security-test/src/test/java/method/MethodAuthorizeServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/test-project/src/test/java/method/MethodAuthorizeServiceTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;chentong2015&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/chentong2015/SpringWebAuthSecurity.git&quot;,
+    &quot;accountId&quot;: &quot;a6459d74-1a16-4405-876b-550152fd3c84&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0002442925644668" />
+      <entry key="MS500" value="1.232749241692266" />
+      <entry key="S2" value="2.1158785915154037" />
+      <entry key="S5" value="2.5773259145496104" />
+      <entry key="S10" value="2.7906636383628403" />
+      <entry key="S30" value="3.6429995219812463" />
+      <entry key="S60" value="4.855918374982663" />
+      <entry key="M2" value="6.057234981678266" />
+      <entry key="M5" value="7.109130383683699" />
+      <entry key="M10" value="7.5330542621677985" />
+      <entry key="M15" value="7.683713116945176" />
+      <entry key="M30" value="7.839307149296551" />
+      <entry key="H1" value="7.919005784192597" />
+      <entry key="H2" value="7.959339620948817" />
+      <entry key="H4" value="7.979628826058644" />
+      <entry key="D1" value="7.99659909786472" />
+      <entry key="W1" value="7.999514016901805" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9594889162779405" />
+      <entry key="MS500" value="1.220744287111733" />
+      <entry key="S2" value="2.1094850973439563" />
+      <entry key="S5" value="2.5740749501193347" />
+      <entry key="S10" value="2.7888777547814523" />
+      <entry key="S30" value="3.642156158832134" />
+      <entry key="S60" value="4.855309105383819" />
+      <entry key="M2" value="6.056835631755569" />
+      <entry key="M5" value="7.108937133538407" />
+      <entry key="M10" value="7.532950851499639" />
+      <entry key="M15" value="7.683642566155991" />
+      <entry key="M30" value="7.839271041665748" />
+      <entry key="H1" value="7.918987517100704" />
+      <entry key="H2" value="7.959330433418775" />
+      <entry key="H4" value="7.979624218713664" />
+      <entry key="D1" value="7.996598328080622" />
+      <entry key="W1" value="7.99951390688619" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3FV0SmYATLLFXGNhcjVK0JdxGkL" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showExcludedFiles" value="false" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{}</component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Work/Work My Projects/Java Spring Web/SpringWebAuthSecurity",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6ae0156d-55dc-44e1-99b4-7d28556d1acb" name="Changes" comment="" />
+      <created>1782144931471</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782144931471</updated>
+      <workItem from="1782144932738" duration="48000" />
+      <workItem from="1784041732851" duration="708000" />
+      <workItem from="1784535070931" duration="6000" />
+      <workItem from="1784536401046" duration="671000" />
+      <workItem from="1789397604068" duration="11000" />
+      <workItem from="1789397632430" duration="102000" />
+    </task>
+    <task id="LOCAL-00001" summary="refresh project">
+      <option name="closed" value="true" />
+      <created>1782144952083</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782144952083</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="LOCAL_CHANGES_DETAILS_PREVIEW_SHOWN" value="false" />
+    <MESSAGE value="refresh project" />
+    <option name="LAST_COMMIT_MESSAGE" value="refresh project" />
+  </component>
 </project>
