@@ -1,0 +1,4 @@
+org\example\controller\user\AdminUserControllerTest.class
+org\example\controller\common\CommonControllerTest.class
+org\example\controller\user\UserDetailsControllerTest.class
+org\example\controller\user\MockUserControllerTest.class

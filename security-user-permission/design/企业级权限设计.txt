@@ -1,0 +1,4 @@
+企业级用户权限设计:
+- 自定义Role_Permission用户操作权限
+- 自定义Annotation权限过滤注解
+- 将权限应用到APP的操作页面

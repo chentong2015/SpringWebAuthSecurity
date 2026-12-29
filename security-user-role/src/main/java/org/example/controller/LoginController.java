@@ -1,6 +1,5 @@
 package org.example.controller;
 
-import org.example.model.UserRequest;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.authentication.AbstractAuthenticationToken;

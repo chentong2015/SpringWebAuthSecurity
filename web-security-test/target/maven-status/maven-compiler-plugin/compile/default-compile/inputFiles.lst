@@ -1,0 +1,10 @@
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\controller\IndexController.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\filter\CustomHeaderValidatorFilter.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\WebSecurityApplication.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\AuthSecurityConfig.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\controller\SecurityController.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\handler\CustomAccessDeniedHandler.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\handler\CustomAuthFailureHandler.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\method\MethodAuthorizeService.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\handler\CustomAuthSuccessHandler.java
+C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\test-project\src\main\java\org\example\handler\UserAuthenticationErrorHandler.java

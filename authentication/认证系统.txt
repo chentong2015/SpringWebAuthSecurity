@@ -1,0 +1,12 @@
+1. Always deny access by default
+2. Implement function access control on server side, never the client
+
+TODO. 约束用户行为的角色授权(Role, Permission)
+Authentication认证: 401 UNAUTHORIZED 对系统访问者身份确认，用户密码登录，二维码登录，刷脸登录...
+Authorization授权: 403 FORBIDDEN 对系统行为进行控制，保护系统隐私数据，为特定接口添加访问权限
+
+TODO. 用户隔离策略
+- 某个用户只能访问和设置属于它自己的资源 !!
+- 不同类型的用户属于不同的APP, 使用系统中的不同服务
+- AppA的用户创建不应该了解AppB用户创建的一些属性配置
+- AppA上不同类型用户(SAML,LOCAL)属性设置也应该隔离

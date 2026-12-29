@@ -1,0 +1,7 @@
+policy\PasswordPolicy.class
+policy\PasswordValidator.class
+PasswordTester.class
+encoder\CustomPasswordEncoder.class
+encoder\HashingPasswordEncoder.class
+encoder\SaltSecureRandom.class
+EncoderConfiguration.class

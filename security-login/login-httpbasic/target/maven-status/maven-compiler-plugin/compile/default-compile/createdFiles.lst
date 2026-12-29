@@ -1,0 +1,6 @@
+org\example\config\AuthSecurityConfig.class
+org\example\controller\SecureController.class
+org\example\TestHttpBasicApplication.class
+org\example\controller\PublicController.class
+org\example\config\UserDetailsConfig.class
+org\example\handler\CustomHttpBasicAuthEntryPoint.class

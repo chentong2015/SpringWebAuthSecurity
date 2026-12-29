@@ -10,10 +10,11 @@
     <packaging>pom</packaging>
 
     <modules>
-        <module>password-encoder-api</module>
+        <module>password-encoder</module>
         <module>security-login</module>
         <module>security-user-role</module>
-        <module>test-project</module>
+        <module>web-security-test</module>
+        <module>security-user-permission</module>
     </modules>
 
     <properties>
