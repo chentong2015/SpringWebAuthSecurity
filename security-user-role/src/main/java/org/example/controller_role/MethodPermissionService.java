@@ -1,6 +1,6 @@
-package org.example.controller.role_permission;
+package org.example.controller_role;
 
-import org.example.controller.filter_object.FilterObject;
+import org.example.filter_object.FilterObject;
 import org.springframework.security.access.prepost.PostAuthorize;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Service;

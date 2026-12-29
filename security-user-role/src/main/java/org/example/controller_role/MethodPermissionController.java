@@ -1,4 +1,4 @@
-package org.example.controller.role_permission;
+package org.example.controller_role;
 
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.GetMapping;

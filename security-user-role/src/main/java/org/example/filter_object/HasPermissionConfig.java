@@ -1,4 +1,4 @@
-package org.example.controller.filter_object;
+package org.example.filter_object;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

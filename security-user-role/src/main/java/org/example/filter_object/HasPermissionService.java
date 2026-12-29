@@ -1,4 +1,4 @@
-package org.example.controller.filter_object;
+package org.example.filter_object;
 
 import org.springframework.security.access.prepost.PostFilter;
 import org.springframework.security.access.prepost.PreFilter;
@@ -9,7 +9,7 @@ import java.util.List;
 @Service
 public class HasPermissionService {
 
-    // 仅保留用户有写权限的条目(执行更新)
+    // 使用自定义的hasPermission实现, 仅保留用户有写权限的条目(执行更新)
     @PreFilter(value = "hasPermission(filterObject, 'write')")
     public void batchUpdate(List<FilterObject> filterObjects) {
         System.out.println("Update: " + filterObjects.size());

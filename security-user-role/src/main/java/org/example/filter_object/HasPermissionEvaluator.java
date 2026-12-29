@@ -1,4 +1,4 @@
-package org.example.controller.filter_object;
+package org.example.filter_object;
 
 import org.springframework.security.access.PermissionEvaluator;
 import org.springframework.security.core.Authentication;
@@ -9,7 +9,7 @@ import java.io.Serializable;
 
 // TODO. 自定义hasPermission()方法逻辑，基于特定Object判断权限
 @Component
-public class FilterObjectPermissionEvaluator implements PermissionEvaluator {
+public class HasPermissionEvaluator implements PermissionEvaluator {
 
     @Override
     public boolean hasPermission(Authentication authentication, Object targetDomainObject, Object permission) {

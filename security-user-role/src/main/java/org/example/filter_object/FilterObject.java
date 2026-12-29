@@ -1,4 +1,4 @@
-package org.example.controller.filter_object;
+package org.example.filter_object;
 
 public class FilterObject {
 
