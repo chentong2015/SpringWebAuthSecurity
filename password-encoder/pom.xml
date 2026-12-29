@@ -12,6 +12,11 @@
     <artifactId>password-encoder</artifactId>
     <packaging>pom</packaging>
 
+    <modules>
+        <module>common-api</module>
+        <module>rest-api</module>
+    </modules>
+
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>

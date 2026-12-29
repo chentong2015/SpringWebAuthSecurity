@@ -4,176 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6ae0156d-55dc-44e1-99b4-7d28556d1acb" name="Changes" comment="refresh folder and module names">
-      <change afterPath="$PROJECT_DIR$/authentication/activate/激活码创建账户.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/activate/邮箱验证前.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/activate/邮箱验证后.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/form/1. 表单登录.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/form/2. 表单登录设计.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/form/3. 表单信息安全.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/form/表单登录设计.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/policy/Password Limit.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/policy/Password Limit1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/policy/Password Limit2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/policy/Password Policy Property.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/policy/Password Policy.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/update/0. 首次登录.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/update/1. 忘记密码.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/update/2. 用户空间.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/update/密码更新设计.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/密码不能前端获取.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/密码暴力破解.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/password/密码验证设计.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/认证系统.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/限制Captcha验证.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/authentication/限制IP多次请求.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/EncoderConfiguration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/PasswordTester.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/encoder/CustomPasswordEncoder.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/encoder/HashingPasswordEncoder.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/encoder/SaltSecureRandom.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/policy/PasswordPolicy.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/classes/policy/PasswordValidator.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/maven-archiver/pom.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/password-encoder/common-api/target/password-encoder-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-SSO/1. Single Sign-On.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-SSO/2. Share Sign-On.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-SSO/会话扩展共享.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-SSO/异地登陆检测.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/HttpFormLoginApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/config/AuthSecurityConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/config/AuthSecurityHandlerConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/config/AuthUserConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/controller/HomeController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/controller/LoginController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/controller/PublicController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/handler/CustomAuthFailureHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/handler/CustomAuthSuccessHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/org/example/handler/CustomLogoutSuccessHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/templates/home.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/templates/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/classes/templates/template.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/login-form-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/maven-archiver/pom.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-form/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/TestHttpBasicApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/config/AuthSecurityConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/config/UserDetailsConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/controller/PublicController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/controller/SecureController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/classes/org/example/handler/CustomHttpBasicAuthEntryPoint.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/login-httpbasic-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/maven-archiver/pom.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-login/login-httpbasic/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-permission/design/企业级权限设计.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-permission/design/用户角色权限.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-permission/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-permission/src/main/java/org/example/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/SpringWebSecurityApp.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/config/AuthSecurityConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/config/AuthUserConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/config/AuthUserPropertiesConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/controller/HomeController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/controller/LoginController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/controller/UserController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/controller_role/MethodPermissionController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/controller_role/MethodPermissionService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/filter_object/FilterObject.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/filter_object/HasPermissionConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/filter_object/HasPermissionController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/filter_object/HasPermissionEvaluator.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/filter_object/HasPermissionService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/handler/AuthEntryPointHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/handler/JwtAuthenticationFilter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/model/AuthUserProperties$UserDetail.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/model/AuthUserProperties.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/model/UserRequest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/classes/org/example/service/DBUserDetailsPasswordService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/maven-archiver/pom.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/security-user-role-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/TEST-org.example.controller.common.CommonControllerTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/TEST-org.example.controller.user.AdminUserControllerTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/TEST-org.example.controller.user.MockUserControllerTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/TEST-org.example.controller.user.UserDetailsControllerTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/org.example.controller.common.CommonControllerTest.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/org.example.controller.user.AdminUserControllerTest.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/org.example.controller.user.MockUserControllerTest.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/surefire-reports/org.example.controller.user.UserDetailsControllerTest.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/test-classes/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/test-classes/org/example/controller/common/CommonControllerTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/test-classes/org/example/controller/user/AdminUserControllerTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/test-classes/org/example/controller/user/MockUserControllerTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security-user-role/target/test-classes/org/example/controller/user/UserDetailsControllerTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/AuthSecurityConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/WebSecurityApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/controller/IndexController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/controller/SecurityController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/filter/CustomHeaderValidatorFilter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/handler/CustomAccessDeniedHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/handler/CustomAuthFailureHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/handler/CustomAuthSuccessHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/handler/UserAuthenticationErrorHandler.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/classes/org/example/method/MethodAuthorizeService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/maven-archiver/pom.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/surefire-reports/TEST-method.MethodAuthorizeServiceTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/surefire-reports/method.MethodAuthorizeServiceTest.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/test-classes/controller/SecurityControllerTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/test-classes/method/MethodAuthorizeServiceTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web-security-test/target/test-project-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/EncoderConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/EncoderConfiguration.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/PasswordTester.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/PasswordTester.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/encoder/CustomPasswordEncoder.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/encoder/CustomPasswordEncoder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/encoder/HashingPasswordEncoder.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/encoder/HashingPasswordEncoder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/encoder/SaltSecureRandom.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/encoder/SaltSecureRandom.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/policy/PasswordPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/policy/PasswordPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/common-api/src/main/java/policy/PasswordValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/common-api/src/main/java/policy/PasswordValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/AuthPasswordConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/AuthPasswordConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/AuthPasswordProject.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/AuthPasswordProject.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/model/UserRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/model/UserRequest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/model/UserRole.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/model/UserRole.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/rest/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/rest/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/rest/RegistrationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/rest/RegistrationController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/password-encoder-api/rest-api/src/main/java/template/service/UserRepoManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/rest-api/src/main/java/template/service/UserRepoManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/AuthSecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthUserConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/users/AuthUserConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/config/AuthUserPropertiesConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/users/AuthUserPropertiesConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/model/AuthUserProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/users/AuthUserProperties.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/model/UserRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/security-user-role/src/main/java/org/example/controller/UserRequest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/AuthSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/AuthSecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/WebSecurityApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/WebSecurityApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/controller/IndexController.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/controller/IndexController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/controller/SecurityController.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/controller/SecurityController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/filter/CustomHeaderValidatorFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/filter/CustomHeaderValidatorFilter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAccessDeniedHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/handler/CustomAccessDeniedHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAuthFailureHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/handler/CustomAuthFailureHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/handler/CustomAuthSuccessHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/handler/UserAuthenticationErrorHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/handler/UserAuthenticationErrorHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/java/org/example/method/MethodAuthorizeService.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/java/org/example/method/MethodAuthorizeService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/test/java/controller/SecurityControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/test/java/controller/SecurityControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-project/src/test/java/method/MethodAuthorizeServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/web-security-test/src/test/java/method/MethodAuthorizeServiceTest.java" afterDir="false" />
+    <list default="true" id="6ae0156d-55dc-44e1-99b4-7d28556d1acb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/password-encoder/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/password-encoder/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -270,27 +102,27 @@
     <option name="showExcludedFiles" value="false" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "git.auto.fetch.suggestion.counter": "2",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Work/Work My Projects/Java Spring Web/SpringWebAuthSecurity",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Work/Work My Projects/Java Spring Web/SpringWebAuthSecurity/security-user-permission/src/main/java/org/example/Main.java",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Work/Work My Projects/Java Spring Web/SpringWebAuthSecurity&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Work/Work My Projects/Java Spring Web/SpringWebAuthSecurity/security-user-permission/src/main/java/org/example/Main.java&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Work\Work My Projects\Java Spring Web\SpringWebAuthSecurity\authentication" />
